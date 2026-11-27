@@ -1,0 +1,29 @@
+{
+  "name": "threadradar-telegram-bot",
+  "version": "1.0.0",
+  "description": "ThreadRadar Telegram Bot MVP — поиск клиентов и заказов в публичных постах Threads",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/pipeline.test.ts",
+    "threads:auth-url": "tsx src/scripts/threadsAuth.ts auth-url",
+    "threads:exchange": "tsx src/scripts/threadsAuth.ts exchange",
+    "threads:refresh": "tsx src/scripts/threadsAuth.ts refresh",
+    "threads:check": "tsx src/scripts/threadsAuth.ts check"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
